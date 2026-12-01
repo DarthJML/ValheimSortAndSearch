@@ -1,0 +1,9 @@
+{
+  "name": "SortAndSearch",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/DarthJML/ValheimSortAndSearch",
+  "description": "Smart recipe sorting (HP/Stamina/Eitr food groups + live search) and base-wide chest search with one-click pull to Bag or open Cybercrate/chest + custom theme colors. Pairs with Robotic Inbox (Cybercrate) and AutoTorch.",
+  "dependencies": [
+    "denikson-BepInExPack_Valheim-5.4.2360"
+  ]
+}
